@@ -1,23 +1,30 @@
-# Hi, I'm Aryan
+# Hi, I'm Aryan Vani
 
-**AI product manager in Bengaluru.** I turn product questions into working prototypes, mostly around LLM routing, evaluation design, inference cost, and keeping a human in the loop. My background is in video ad-tech product management, and now I build AI products end to end.
+**AI Product Manager** (~4 years) — I build AI products people actually use, and measure whether they work. Discovery, experimentation, LLM workflows/evaluation, and product analytics across consumer and business products.
 
-Open to AI PM roles in Bengaluru or remote · [LinkedIn](https://www.linkedin.com/in/aryan-vani/)
+Bengaluru · immediate joiner · open to India metros, Dubai, Europe, and remote
+[Portfolio](https://aryanvani.ai.studio) · [LinkedIn](https://www.linkedin.com/in/aryan-vani/)
 
-### Selected projects
+## Selected prototypes
 
-| Project | The product question | Try it |
+| Project | What / why | Try it |
 | --- | --- | --- |
-| [CascadeEval](https://github.com/aaryanvani-PM/CascadeEval) | When is a cheaper model good enough? Heuristic routing across Gemini tiers, pairwise judging, and cost modeling. | [Demo](https://cascadeeval.ai.studio/) |
-| [Prism AI PM Toolkit](https://github.com/aaryanvani-PM/Prism-AI-PM-toolkit) | How do you plan an AI feature? Architecture trade-offs, unit economics, evaluation scenarios, and A/B test sizing in one workspace. | [Demo](https://prismai.ai.studio/) |
-| [CrystalAI](https://github.com/aaryanvani-PM/CrystalAI) | How do you make a complex idea explorable? Prompt-to-infographic generation with interactive, editable cards. | [Demo](https://visualizerai.ai.studio/) |
+| [Teach-Back Examiner](https://github.com/aaryanvani-PM/teach-back-examiner) | An AI student asks doubts; you clear them by tapping answers. Teaching exposes gaps that being taught hides. | [Demo](https://aaryanvani-pm.github.io/teach-back-examiner/) |
+| [CascadeEval](https://github.com/aaryanvani-PM/CascadeEval) | When is a cheaper model good enough? LLM routing, pairwise judging, inference-cost modelling. | [Demo](https://cascadeeval.ai.studio/) |
+| [Prism AI Studio](https://github.com/aaryanvani-PM/Prism-AI-PM-toolkit) | AI PM decision studio: architecture trade-offs, unit economics, eval scenarios, A/B planning. | [Demo](https://prismai.ai.studio/) |
+| [BidLab](https://github.com/aaryanvani-PM/bidlab) | OpenRTB auction simulator: floors, latency, fill/eCPM trade-offs (synthetic data). | [Demo](https://aaryanvani-pm.github.io/bidlab/) |
+| [EngageLab](https://github.com/aaryanvani-PM/engagelab) | Growth sandbox: funnels, segments, campaign simulation, A/B readouts (synthetic data). | [Demo](https://aaryanvani-pm.github.io/engagelab/) |
+| [AdAnalytics MCP Server](https://github.com/aaryanvani-PM/adanalytics-mcp-server) | Governed analytics tools for LLM agents over MCP, with auth, rate limits, audit log. | — |
+| [Jira AI Triage](https://github.com/aaryanvani-PM/jira-ai-triage-app) | Atlassian Forge prototype: LLM-assisted issue triage with one-click apply. | — |
 
-**More prototypes:** [Cashflow Copilot](https://github.com/aaryanvani-PM/Cashflow-copilot) (bank-statement enrichment and subscription-leak detection) · [StayMatch](https://github.com/aaryanvani-PM/Staymatch) (conversational stay search backed by review evidence) · [Pulse on Mac](https://github.com/aaryanvani-PM/pulse-on-mac) (Apple Watch heart rate in the Mac menu bar, in Swift)
+More: [Cashflow Copilot](https://github.com/aaryanvani-PM/Cashflow-copilot) · [AI Visualizer](https://github.com/aaryanvani-PM/CrystalAI) · [StayMatch](https://github.com/aaryanvani-PM/Staymatch) · [Pulse on Mac](https://github.com/aaryanvani-PM/pulse-on-mac)
 
-Each README says what is implemented, what is simulated, and what still needs validation.
+Each README states what is implemented, what is simulated/synthetic, and what still needs validation. No invented usage figures.
 
-### Product experience
+## Experience
 
-- **Silverpush, Associate Product Manager** (<!-- YYYY–YYYY -->): live-stream and VOD advertising, video analytics, and monetization workflows. <!-- add one outcome, e.g. "shipped X, which lifted Y by Z%" -->
-- **Vidgyor, Associate Product Manager** (<!-- YYYY–YYYY -->): multistreaming, video-player monetization, and customer onboarding. <!-- add one outcome -->
-- **CompUp.io, Product Management Intern** (<!-- YYYY -->): product discovery, analytics, and work with the data science team. <!-- add one outcome -->
+- **Silverpush** — Associate Product Manager / Product Manager (Apr 2024–Jun 2026)
+- **Vidgyor** (acquired by Silverpush) — Associate Product Manager (Nov 2022–Apr 2024)
+- **CompUp.io** (YC S22) — Product Management Intern (May–Nov 2022)
+
+Skills: AI product management, LLM evaluation, experimentation/A/B testing, product analytics, SQL, APIs/MCP, 0-to-1 launches.
