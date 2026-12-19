@@ -9,6 +9,7 @@ Bengaluru · immediate joiner · open to India metros, Dubai, Europe, and remote
 
 | Project | What / why | Try it |
 | --- | --- | --- |
+| [Agent Flight Deck](https://github.com/aaryanvani-PM/agent-flight-deck) | How much autonomy has your agent earned? Autonomy tiers, human gates on irreversible steps, eval-gated promotion, shadow-to-canary rollout, cost/latency budgets (synthetic data). | [Demo](https://aaryanvani-pm.github.io/agent-flight-deck/) |
 | [Teach-Back Examiner](https://github.com/aaryanvani-PM/teach-back-examiner) | An AI student asks doubts; you clear them by tapping answers. Teaching exposes gaps that being taught hides. | [Demo](https://aaryanvani-pm.github.io/teach-back-examiner/) |
 | [CascadeEval](https://github.com/aaryanvani-PM/CascadeEval) | When is a cheaper model good enough? LLM routing, pairwise judging, inference-cost modelling. | [Demo](https://cascadeeval.ai.studio/) |
 | [Prism AI Studio](https://github.com/aaryanvani-PM/Prism-AI-PM-toolkit) | AI PM decision studio: architecture trade-offs, unit economics, eval scenarios, A/B planning. | [Demo](https://prismai.ai.studio/) |
